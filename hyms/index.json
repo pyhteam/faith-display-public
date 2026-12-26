@@ -1,0 +1,92 @@
+{
+  "books": [
+    {
+      "name": "CA KHÚC CHÚC TÔN",
+      "file_name": "CA KHÚC CHÚC TÔN.json",
+      "language": "vi",
+      "version": 1,
+      "hymn_count": 600,
+      "size_bytes": 423010,
+      "description": "Bộ Thánh Ca Tiếng Việt",
+      "license": null,
+      "content_hash": "f8cbed456f4f7b5c"
+    },
+    {
+      "name": "Cov Nkauj Qhuas Vajtswv - Hmoob Dawb",
+      "file_name": "Cov Nkauj Qhuas Vajtswv - Hmoob Dawb.json",
+      "language": "hmn",
+      "version": 1,
+      "hymn_count": 289,
+      "size_bytes": 354295,
+      "description": "Thánh ca Hmong Dawb (White Hmong) · Mekong Christian Media · CC BY-SA 3.0",
+      "license": "CC BY-SA 3.0",
+      "content_hash": "4772ab36ebe61e81"
+    },
+    {
+      "name": "Cov Ntseeg Yexus Phau Nkauj 2012 - Hmoob Dawb",
+      "file_name": "Cov Ntseeg Yexus Phau Nkauj 2012 - Hmoob Dawb.json",
+      "language": "hmn",
+      "version": 3,
+      "hymn_count": 415,
+      "size_bytes": 532446,
+      "description": "Phau Nkauj Hmoob Dawb · Nguồn: Cov Ntseeg Yexus Phau Nkauj (2012), Hmong District (chuyển tự động, chưa soát lời)",
+      "license": "Dùng phi thương mại, phải ghi nguồn (theo cho phép của tác giả, do chủ repo xác nhận)",
+      "content_hash": "cc08c87f73c33c99"
+    },
+    {
+      "name": "Cov Ntseeg Yexus Phoo Nkauj 2012 - Hmoob Ntsuab",
+      "file_name": "Cov Ntseeg Yexus Phoo Nkauj 2012 - Hmoob Ntsuab.json",
+      "language": "hmn",
+      "version": 2,
+      "hymn_count": 436,
+      "size_bytes": 550838,
+      "description": "Phoo Nkauj Hmoob Ntsuab · Nguồn: Cov Ntseeg Yexus Phoo Nkauj (2012), Hmong District",
+      "license": "Dùng phi thương mại, phải ghi nguồn (theo cho phép của tác giả, do chủ repo xác nhận)",
+      "content_hash": "15464d0ac7ccc417"
+    },
+    {
+      "name": "THÁNH CA BÁP-TÍT BẮC MỸ",
+      "file_name": "THÁNH CA BÁP-TÍT BẮC MỸ.json",
+      "language": "vi",
+      "version": 1,
+      "hymn_count": 501,
+      "size_bytes": 280890,
+      "description": "Bộ Thánh Ca Tiếng Việt",
+      "license": null,
+      "content_hash": "70540a184b4a8139"
+    },
+    {
+      "name": "THÁNH CA HTTL VIỆT NAM",
+      "file_name": "THÁNH CA HTTL VIỆT NAM.json",
+      "language": "vi",
+      "version": 2,
+      "hymn_count": 903,
+      "size_bytes": 1392672,
+      "description": "Bộ Thánh Ca Tiếng Việt",
+      "license": null,
+      "content_hash": "9994667297b1b466"
+    },
+    {
+      "name": "THÁNH CA TIN LÀNH BẮC MỸ",
+      "file_name": "THÁNH CA TIN LÀNH BẮC MỸ.json",
+      "language": "vi",
+      "version": 1,
+      "hymn_count": 511,
+      "size_bytes": 853477,
+      "description": "Bộ Thánh Ca Tiếng Việt",
+      "license": null,
+      "content_hash": "d3e548808f3f4fb7"
+    },
+    {
+      "name": "TÔN VINH CHÚA HẰNG HỮU",
+      "file_name": "TÔN VINH CHÚA HẰNG HỮU.json",
+      "language": "vi",
+      "version": 2,
+      "hymn_count": 387,
+      "size_bytes": 459386,
+      "description": "Bộ Thánh Ca Tiếng Việt",
+      "license": null,
+      "content_hash": "bb9a395ce9e03077"
+    }
+  ]
+}
