@@ -1,0 +1,144 @@
+{
+  "bibles": [
+    {
+      "abbreviation": "BD2011",
+      "title": "The Vietnamese Bible, 2011 Version",
+      "local_title": "Kinh Thánh Tiếng Việt, Bản Dịch 2011",
+      "language": "vie",
+      "version": 1,
+      "size_bytes": 9420256,
+      "license": null,
+      "content_hash": "4cda790471d2b28b"
+    },
+    {
+      "abbreviation": "BPT",
+      "title": "Holy Bible: Easy-to-Read Translation",
+      "local_title": "Thánh Kinh: Bản Phổ thông",
+      "language": "vie",
+      "version": 1,
+      "size_bytes": 8717842,
+      "license": null,
+      "content_hash": "1c9402ff476b9e05"
+    },
+    {
+      "abbreviation": "BSB",
+      "title": "Berean Standard Bible",
+      "local_title": "Berean Standard Bible",
+      "language": "eng",
+      "version": 1,
+      "size_bytes": 5204306,
+      "license": "Public Domain",
+      "content_hash": "c9db61078c3c8b8d"
+    },
+    {
+      "abbreviation": "HMOBSV",
+      "title": "The Holy Bible - Blue Hmong Standard Version (2004)",
+      "local_title": "Vaajtswv Txujlug - lug Moob Ntsuab  - txhais tshab xyoo 2004",
+      "language": "hnj",
+      "version": 1,
+      "size_bytes": 8517474,
+      "license": null,
+      "content_hash": "587df44527c8326e"
+    },
+    {
+      "abbreviation": "HMOWSV",
+      "title": "The Holy Bible - White Hmong Standard Version (2004)",
+      "local_title": "Vajtswv Txojlus - lus Hmoob Dawb - txhais tshiab xyoo 2004",
+      "language": "mww",
+      "version": 1,
+      "size_bytes": 8570463,
+      "license": null,
+      "content_hash": "bcb1ba0e52c444af"
+    },
+    {
+      "abbreviation": "HNJ2022",
+      "title": "The Holy Bible in Blue Hmong 2022",
+      "local_title": "Vaajlugkub",
+      "language": "hnj",
+      "version": 1,
+      "size_bytes": 8667868,
+      "license": null,
+      "content_hash": "c4b344670d8646f9"
+    },
+    {
+      "abbreviation": "KJV",
+      "title": "King James Version",
+      "local_title": "King James Version",
+      "language": "eng",
+      "version": 1,
+      "size_bytes": 5470668,
+      "license": "Public Domain",
+      "content_hash": "505ffc395b04eef3"
+    },
+    {
+      "abbreviation": "MWW2022",
+      "title": "The Holy Bible in White Hmong 2022",
+      "local_title": "Vajluskub",
+      "language": "mww",
+      "version": 1,
+      "size_bytes": 8656400,
+      "license": null,
+      "content_hash": "a56892df7932bc70"
+    },
+    {
+      "abbreviation": "NKJV",
+      "title": "New King James Version",
+      "local_title": "New King James Version",
+      "language": "eng",
+      "version": 1,
+      "size_bytes": 7783549,
+      "license": null,
+      "content_hash": "8982f9f4b72208a1"
+    },
+    {
+      "abbreviation": "NVB",
+      "title": "Kinh Thánh Bản Dịch Mới",
+      "local_title": "Kinh Thánh Bản Dịch Mới",
+      "language": "vie",
+      "version": 1,
+      "size_bytes": 8710814,
+      "license": null,
+      "content_hash": "81ce39bb9e9fe8a4"
+    },
+    {
+      "abbreviation": "VCB",
+      "title": "Vietnamese Contemporary Bible (open edition, text only)",
+      "local_title": "Kinh Thánh Hiện Đại",
+      "language": "vie",
+      "version": 2,
+      "size_bytes": 6101360,
+      "license": "CC BY-SA 4.0",
+      "content_hash": "234d4fd81388066f"
+    },
+    {
+      "abbreviation": "VIE1925",
+      "title": "The Vietnamese Bible 1925",
+      "local_title": "Kinh Thánh Tiếng Việt 1925",
+      "language": "vie",
+      "version": 1,
+      "size_bytes": 8825049,
+      "license": null,
+      "content_hash": "45299fa5f122f73b"
+    },
+    {
+      "abbreviation": "VIE2010",
+      "title": "The Revised Vietnamese Bible 2010",
+      "local_title": "Kinh Thánh Tiếng Việt Bản Hiệu Đính 2010",
+      "language": "vie",
+      "version": 1,
+      "size_bytes": 8851160,
+      "license": null,
+      "content_hash": "894591c6109f2f09"
+    },
+    {
+      "abbreviation": "WEB",
+      "title": "World English Bible",
+      "local_title": "World English Bible",
+      "language": "eng",
+      "version": 1,
+      "size_bytes": 5359453,
+      "license": "Public Domain",
+      "content_hash": "df1d98ec765c9223"
+    }
+  ]
+}
